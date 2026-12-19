@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+@theme {
+  /* Primary: deep emerald */
+  --color-emerald-primary: #065f46;
+  --color-primary: #065f46;
+  /* Accent: gold */
+  --color-gold: #d97706;
+  --color-accent: #d97706;
+  /* Borders */
+  --color-border-slate: #cbd5e1;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 15mm;
+  }
+
+  html,
+  body {
+    background: #fff !important;
+    color: #000 !important;
+  }
+
+  /* Show only the dossier panel, even if another tab is active */
+  [role="tabpanel"] {
+    display: none !important;
+  }
+
+  [role="tabpanel"]:has(.print-dossier),
+  [role="tabpanel"][hidden]:has(.print-dossier) {
+    display: block !important;
+  }
+
+  .print-dossier,
+  .print-dossier * {
+    background: #fff !important;
+    color: #000 !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  .print-dossier {
+    border: none !important;
+    padding: 0 !important;
+  }
+
+  .print-dossier table {
+    border-collapse: collapse;
+    width: 100%;
+  }
+
+  .print-dossier thead {
+    display: table-header-group;
+  }
+
+  .print-dossier tr,
+  .print-dossier li,
+  .dossier-section {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+}

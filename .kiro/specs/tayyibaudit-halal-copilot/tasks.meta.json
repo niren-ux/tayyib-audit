@@ -1,0 +1,351 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Initialize Next.js (App Router, TypeScript, Tailwind CSS) with `openai`, `zod`, Vitest, React Testing Library, and fast-check": [
+      {
+        "executionId": "55bd3863-a010-4587-924a-1fe853fc4d4a",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797653699575
+      },
+      {
+        "executionId": "55bd3863-a010-4587-924a-1fe853fc4d4a",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797653712239
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797654760541
+      }
+    ],
+    "1.2 Define shared types and zod schemas in `lib/types.ts` and `lib/schemas.ts`": [
+      {
+        "executionId": "55bd3863-a010-4587-924a-1fe853fc4d4a",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797653701191
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797654765762
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797654815640
+      }
+    ],
+    "2.1 Implement `validateFile`, `normalizeClassification`, `normalizeSeverity`, `parseIngredients`, and `parsePremise`": [
+      {
+        "executionId": "55bd3863-a010-4587-924a-1fe853fc4d4a",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797653701386
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797654824225
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797654935593
+      }
+    ],
+    "2.2 Implement `badgeFor`, `suppliersFor` (Malaysian JAKIM-certified supplier lookup), and `mergeMasterList`": [
+      {
+        "executionId": "55bd3863-a010-4587-924a-1fe853fc4d4a",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797653701460
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797654829185
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797654936208
+      }
+    ],
+    "2.3 Implement `readinessScore`, `correctiveActions`, and `buildChecklist`": [
+      {
+        "executionId": "55bd3863-a010-4587-924a-1fe853fc4d4a",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797653701527
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797654833122
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797654937197
+      }
+    ],
+    "3. Checkpoint: pure logic": [
+      {
+        "executionId": "55bd3863-a010-4587-924a-1fe853fc4d4a",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797653701591
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797655006096
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797655081438
+      }
+    ],
+    "4.1 Create demo fixtures and four sample images in `public/samples/`": [
+      {
+        "executionId": "55bd3863-a010-4587-924a-1fe853fc4d4a",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797653701728
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797654840055
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797654938181
+      }
+    ],
+    "4.2 Implement `lib/ai/client.ts` and `lib/ai/prompts.ts`": [
+      {
+        "executionId": "55bd3863-a010-4587-924a-1fe853fc4d4a",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797653701808
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797654845544
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797654938599
+      }
+    ],
+    "4.3 Implement `runVision` with timeout, code-fence stripping, schema validation, and fallback on any error": [
+      {
+        "executionId": "55bd3863-a010-4587-924a-1fe853fc4d4a",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797653701888
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797654946879
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797654997814
+      }
+    ],
+    "4.5 Implement `/api/audit-ingredients` and `/api/audit-premise` route handlers": [
+      {
+        "executionId": "55bd3863-a010-4587-924a-1fe853fc4d4a",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797653701956
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797655012019
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797655082299
+      }
+    ],
+    "5. Checkpoint: server layer": [
+      {
+        "executionId": "55bd3863-a010-4587-924a-1fe853fc4d4a",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797653702602
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797655180029
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797655374964
+      }
+    ],
+    "6.1 Implement `AuditProvider` (context and reducer) holding company, category, audits, master list, and fixed ids": [
+      {
+        "executionId": "55bd3863-a010-4587-924a-1fe853fc4d4a",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797653702822
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797654950077
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797654998623
+      }
+    ],
+    "6.2 Build `Header`, `Tabs` (ARIA tablist, keyboard navigation), `ExportBar` (sticky), `Disclaimer`, `DemoNotice`, and the root layout": [
+      {
+        "executionId": "55bd3863-a010-4587-924a-1fe853fc4d4a",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797653702925
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797655018701
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797655083292
+      }
+    ],
+    "6.3 Build `ImageDropzone` with drag-and-drop, file picker, validation errors, preview with alt text, and loading state": [
+      {
+        "executionId": "55bd3863-a010-4587-924a-1fe853fc4d4a",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797653703032
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797655022976
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797655083858
+      }
+    ],
+    "6.4 Build the Ingredient Auditor tab": [
+      {
+        "executionId": "55bd3863-a010-4587-924a-1fe853fc4d4a",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797653703150
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797655092435
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797655172274
+      }
+    ],
+    "6.5 Build the Premise Inspector tab": [
+      {
+        "executionId": "55bd3863-a010-4587-924a-1fe853fc4d4a",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797653703262
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797655097391
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797655172919
+      }
+    ],
+    "6.6 Build the Dossier tab and print styles": [
+      {
+        "executionId": "55bd3863-a010-4587-924a-1fe853fc4d4a",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797653703357
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797655103865
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797655173450
+      }
+    ],
+    "6.7 Assemble `app/page.tsx` and wire all tabs to the provider": [
+      {
+        "executionId": "55bd3863-a010-4587-924a-1fe853fc4d4a",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797653703473
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797655184068
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797655374316
+      }
+    ],
+    "7. Final checkpoint": [
+      {
+        "executionId": "55bd3863-a010-4587-924a-1fe853fc4d4a",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797653703575
+      },
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797655380694
+      }
+    ],
+    "1. Scaffold the project": [
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797654815866
+      }
+    ],
+    "2. Implement pure audit logic": [
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797654937387
+      }
+    ],
+    "4. Implement the AI client, fixtures, and API routes": [
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797655082509
+      }
+    ],
+    "6. Build the dashboard UI": [
+      {
+        "executionId": "3a8a43f3-a2e9-4420-ae1e-1be4d7b3f317",
+        "chatSessionId": "sess_732efe29-ab74-451b-9062-00b9d3f347c4",
+        "timestamp": 1797655374489
+      }
+    ]
+  }
+}

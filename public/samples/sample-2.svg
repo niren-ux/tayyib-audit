@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-label="Illustrative ingredient label: Local Sambal Paste with JAKIM halal logo">
+  <rect width="640" height="420" fill="#f1f5f9"/>
+  <rect x="120" y="20" width="400" height="380" rx="14" fill="#fff" stroke="#94a3b8" stroke-width="3"/>
+  <rect x="120" y="20" width="400" height="70" rx="14" fill="#b91c1c"/>
+  <text x="320" y="64" font-family="Arial" font-size="26" font-weight="bold" fill="#fff" text-anchor="middle">LOCAL SAMBAL PASTE</text>
+  <text x="140" y="125" font-family="Arial" font-size="18" font-weight="bold" fill="#0f172a">BAHAN / INGREDIENTS:</text>
+  <text x="140" y="155" font-family="Arial" font-size="16" fill="#0f172a">Red chilli, shallots, palm oil,</text>
+  <text x="140" y="180" font-family="Arial" font-size="16" fill="#0f172a">tamarind, sugar, salt.</text>
+  <circle cx="200" cy="300" r="48" fill="#fff" stroke="#065f46" stroke-width="4"/>
+  <text x="200" y="296" font-family="Arial" font-size="18" font-weight="bold" fill="#065f46" text-anchor="middle">HALAL</text>
+  <text x="200" y="316" font-family="Arial" font-size="11" fill="#065f46" text-anchor="middle">JAKIM Malaysia</text>
+  <text x="280" y="290" font-family="Arial" font-size="14" fill="#475569">Berat bersih 250 g</text>
+  <text x="280" y="312" font-family="Arial" font-size="14" fill="#475569">Dibuat di Malaysia</text>
+  <text x="320" y="385" font-family="Arial" font-size="11" fill="#64748b" text-anchor="middle">Illustrative sample image for demo use</text>
+</svg>
